@@ -1,3 +1,3 @@
 def capitalize_words(text):
-    return text.title()
-print(capitalize_words("hello world"))
+    """ทำให้ตัวอักษรแรกของแต่ละคำเป็นตัวพิมพ์ใหญ่"""
+    return " ".join(word.capitalize() for word in text.split())

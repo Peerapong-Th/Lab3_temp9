@@ -32,7 +32,10 @@ python main.py
 
 ฟังก์ชัน `capitalize_words(text)` ทำให้ตัวอักษรแรกของแต่ละคำเป็นตัวพิมพ์ใหญ่
 
-ตัวอย่าง: `capitalize_words("hello first year")` ได้ `"Hello First Year"`
+ตัวอย่าง:
+
+- `capitalize_words("hello first year")` ได้ `"Hello First Year"`
+- `capitalize_words("a b")` ได้ `"A B"`
 
 ## ผู้จัดทำ
 
@@ -50,4 +53,4 @@ python main.py
 
 ### สมาชิก 4
 
-[รหัสนักศึกษา] [ชื่อ-นามสกุล]
+69114540341 นาย ภาณุวัฒน์ วงษ์เห็ม
